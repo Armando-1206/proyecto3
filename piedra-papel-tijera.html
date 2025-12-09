@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROYECTO 3</title>
+</head>
+<body>
+    
+</body>
+
+<script>
+    let bienvenida="bienvenido, ingrese la cuenta";
+    alert(bienvenida);
+    let registro;
+    let registro2;
+    var piedra, papel, tijera;
+
+    registro=prompt("ingrese el usuario: ");
+    registro2=prompt("Ingrese la contraseña: ");
+    if(registro=="profe" && registro2=="2025"){
+        let saludo="Cuenta correcta bienvenido";
+        alert(saludo);
+        let jugador1, jugador2;
+        jugador1=prompt("JUGADOR 1: elija piedra, papel o tijera( a)piedra  b)papel  c)tijera): ");
+        jugador2=prompt("JUGADOR 2: elija piedra, papel o tijera( a)piedra  b)papel  c)tijera): ");
+        
+        if((jugador1=="a" && jugador2=="c") || (jugador1=="b" && jugador2=="a") || (jugador1=="c" && jugador2=="b")){
+            document.write("El primer jugador gana");
+        }else if((jugador1=="c" && jugador2=="a") || (jugador1=="a" && jugador2=="b") || (jugador1=="b" && jugador2=="c")){
+            document.write("El segundo jugador gana");
+        }else if((jugador1=="a" && jugador2=="a") || (jugador1=="b" && jugador2=="b") || (jugador1=="c" && jugador2=="c")){
+            document.write("La ronda es un empate");
+        }
+        else{
+            document.write("Caracteres incorrectos o invalidos vuelva a intentar");
+        }
+        
+    }
+    else{
+        document.write("clave o usuario incorrecto");
+    }
+</script>
+
+</html>
